@@ -4,9 +4,17 @@
 
 # CompliProof
 
+</div>
+
+<p float="left">
+  <strong>CompliProof 0.1.0</strong><br>
+  <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
+</p>
+
+
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/CompliProof/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/CompliProof/actions)
+[![CI](https://github.com/Hatemshalaby15071979/CompliProof/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/CompliProof/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/CompliProof)](https://github.com/Hatemshalaby15071979/CompliProof/commits/audit/shipment-candidate)
 ![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
@@ -17,13 +25,6 @@
      number decays silently. Run the suite for a current figure;
      the CI badge above is the live status. -->
 <!-- badges:end -->
-
-</div>
-
-<p float="left">
-  <strong>CompliProof 0.1.0</strong><br>
-  <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
-</p>
 
 ## What is this?
 
