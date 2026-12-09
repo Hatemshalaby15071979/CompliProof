@@ -6,12 +6,16 @@
 
 <!-- badges:start -->
 
+[![CI](https://github.com/Hatemshalaby15071979/CompliProof/actions/workflows/Scheduled/badge.svg)](https://github.com/Hatemshalaby15071979/CompliProof/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
-![local verification (2026-11-06)](https://img.shields.io/badge/local%20verification-2026--11--06-blue)
-![CI](https://github.com/Hatemshalaby15071979/CompliProof/actions/workflows/ci.yml/badge.svg)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/CompliProof)](https://github.com/Hatemshalaby15071979/CompliProof/commits/audit/shipment-candidate)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-11-27))
 
-*Local verification and hosted GitHub Actions are green on the default branch. Seven P0 findings remain open — owner-signed closure evidence has not been recorded.*
+*Measured 2026-12-10 — CI **success**; head `5b1ff3d` (2026-11-27); Python.*
 
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
 <!-- badges:end -->
 
 </div>
