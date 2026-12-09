@@ -12,6 +12,7 @@
 </p>
 
 
+
 <!-- badges:start -->
 
 [![CI](https://github.com/Hatemshalaby15071979/CompliProof/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/CompliProof/actions)
@@ -19,7 +20,7 @@
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/CompliProof)](https://github.com/Hatemshalaby15071979/CompliProof/commits/audit/shipment-candidate)
 ![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `a1d698d` (2026-12-09); Python.*
+*Measured 2026-12-10 — CI **success**; head `77bf001` (2026-12-09); Python.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
