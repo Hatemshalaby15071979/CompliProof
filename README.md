@@ -27,7 +27,7 @@
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
-## What is this?
+## What this is and why it's here
 
 CompliProof compares two CSV exports — say, from two different systems — matches the rows by a shared ID, and shows you clearly what matches, what only exists on one side, and what differs. It then produces a report (HTML, PDF, or CSV) and keeps a tamper-evident local audit trail of everything it did.
 
